@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="320" height="320" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular background -->
+  <circle cx="160" cy="160" r="150" fill="#243B5A"/>
+  <!-- Border -->
+  <circle cx="160" cy="160" r="144" fill="none" stroke="#545F72" stroke-width="12"/>
+  <!-- Newspaper icon (simplified) - white color -->
+  <g transform="translate(0, 20)">
+    <path d="M160 260 C140 260 125 250 110 235 C95 220 85 195 85 160 C85 125 95 100 110 85 C125 70 140 60 160 60 C180 60 195 70 210 85 C225 100 235 125 235 160 C235 195 225 220 210 235 Z" fill="#FFFFFF"/>
+    <path d="M160 180 C140 180 125 175 110 165 C95 155 85 135 85 100 C85 65 95 40 110 30 C125 20 140 15 160 15 C180 15 195 20 210 30 C225 45 235 65 235 100 C235 135 225 155 210 165 Z" fill="#FFFFFF"/>
+  </g>
+  <!-- Orange accent dot -->
+  <circle cx="260" cy="60" r="12" fill="#F4A261"/>
+</svg>
